@@ -28,5 +28,5 @@ If you have objects selected when you start the command, those objects will also
 ---
 ## Related Commands
 ```dataview
-LIST FROM "AutoCAD Command Reference" where contains(categories, this.categories[0])
+LIST FROM "CAD Reference/AV Commands" where contains(categories, this.categories[0])
 ```

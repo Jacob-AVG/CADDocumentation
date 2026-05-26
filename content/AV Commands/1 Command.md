@@ -33,6 +33,6 @@ If you have objects selected when you start the command, those objects will also
 ```dataview
 TABLE WITHOUT ID
 	link(file.link, commandName) AS " ", blurb as ""
-FROM "AutoCAD Command Reference"
+FROM "CAD Reference/AV Commands"
 WHERE contains(categories, this.categories[0]) AND commandName != this.commandName
 ```
